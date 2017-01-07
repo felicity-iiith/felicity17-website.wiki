@@ -1,6 +1,6 @@
 
 #Instructions:
-This wiki provides instructions for setting up incomming/outgoing felicity.iiit.ac.in emails. Feel free to contact contact@felicity.iiit.ac.in in case of any issues.
+This wiki provides instructions for setting up incomming/outgoing felicity.iiit.ac.in emails. Feel free to contact root@felicity.iiit.ac.in in case of any issues.
 
 ##Incoming
 Incoming messages are already configured to go into your mailboxes. But felicity.iiit.ac.in domain is notorious for sending Junk / Spam. So, please take some time out, and configure a email filter to always allow incoming from Felicity.
