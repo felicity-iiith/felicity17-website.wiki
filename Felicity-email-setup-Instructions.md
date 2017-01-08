@@ -30,6 +30,6 @@ Outgoing is fully authenticated, and only accounts which are valid, can send ema
 ![Image4](http://i.imgur.com/PrPDdS3.png)
 
 7. Congratulations! To send a email from the new email, go to "Compose" and select your email.  
-![Image4](http://i.imgur.com/1t2DW05.png)
+![Image4](http://i.imgur.com/gpb9dB4.png)
 
 Enjoy your new email from Felicity.
