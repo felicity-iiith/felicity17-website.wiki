@@ -29,5 +29,7 @@ Outgoing is fully authenticated, and only accounts which are valid, can send ema
 6. Check the page, and ensure that you check the following option.
 ![Image4](http://i.imgur.com/PrPDdS3.png)
 
+7. Congratulations! To send a email from the new email, go to "Compose" and select your email.  
+![Image4](http://i.imgur.com/1t2DW05.png)
 
 Enjoy your new email from Felicity.
