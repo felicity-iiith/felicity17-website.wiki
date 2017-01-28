@@ -7,7 +7,7 @@ Incoming messages are already configured to go into your mailboxes. But felicity
 
 The easist way is to add the account into your address book.
 
-Also, If you find felicity emails ending up in your spam folder, then, please mark them as `Not Spam`. This will help in not getting the felicity-serve tagged as a _spammer_ in future.  
+Also, If you find felicity emails ending up in your spam folder, then, please mark them as `Not Spam`. This will help in not getting the felicity-server tagged as a _spammer_ in future.  
 ![Not Spam Image](https://ptpb.pw/G00o.png)
   
 ##Outgoing
